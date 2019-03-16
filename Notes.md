@@ -5,3 +5,4 @@ Flashing the chip using "st-flash --format ihex write serial.hex" works fine, bu
 
 ### Solution:
 TBD
+Possible leads: BOOT0 configuration
