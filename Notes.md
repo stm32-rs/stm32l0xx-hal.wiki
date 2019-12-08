@@ -17,4 +17,4 @@ Perform a hardware reset (button if your board has it) before flashing the MCU.
 Discovered more odd behavior when flashing new programs to the MCU. I.e - TIMER2 interrupt would crash the program after the first call.
 
 ### Solution (work around):
-Remove power from the device by disconnecting the st-link programmer tool and USB debug cable and wait a few seconds. Reconnect the USB debug cable. If this doesn't work, reset the MCU (using a the hardware reset button) several times. The root cause of this problem is tbd. Likely due to some odd configuration artifacts left over by the st-link programmer tool.
+Remove power from the device by disconnecting the st-link programmer tool and USB debug cable and wait a few seconds. Reconnect the USB debug cable. If this doesn't work, press and hold the MCU reset button for 5-10 seconds. Multiple resets maybe required. The root cause of this issue is tbd and likely due to an odd configuration artifacts left over by the st-link programmer tool under certain conditions.
